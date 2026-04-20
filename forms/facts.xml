@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form>
+	<field type="text" name="number" label="Number" />
+	<field type="text" name="mark" label="Mark" />
+	<field type="text" name="metric" label="Metric" filter="raw"/> 
+</form>

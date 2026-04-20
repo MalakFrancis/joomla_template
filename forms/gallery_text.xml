@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form>
+	<field type="media" name="img" />
+	<field type="text" name="title" />
+	<field type="textarea" name="text" />
+</form>

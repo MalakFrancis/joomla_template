@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE install PUBLIC "-//Joomla! 2.5//DTD template 1.0//EN" "https://www.joomla.org/xml/dtd/2.5/template-install.dtd">
+<extension version="3.1" type="template" client="site">
+	<name>r9</name>
+	<version>1.0</version>
+	<creationDate>11/3/2018</creationDate>
+	<author>Road9 Media</author>
+	<authorEmail>mfrancis@road9media.com</authorEmail>
+	<copyright>Copyright (C) 2005 - 2018 Open Source Matters, Inc. All rights reserved.</copyright>
+	<description>Basic template to build on</description>
+	<files>
+		<filename>component.php</filename>
+		<filename>error.php</filename>
+		<filename>favicon.ico</filename>
+		<filename>index.php</filename>
+		<filename>templateDetails.xml</filename>
+		<folder>images</folder>
+		<folder>css</folder>
+		<folder>html</folder>
+		<folder>js</folder>
+		<folder>language</folder>
+	</files>
+	<positions>
+		<position>header</position>
+		<position>content-top</position>
+		<position>content-inside</position>
+		<position>content-bottom</position>
+		<position>footer</position>
+	</positions>
+	<languages folder="language">
+		<language tag="en-GB">en-GB/en-GB.tpl_r9.ini</language>
+		<language tag="en-GB">en-GB/en-GB.tpl_r9.sys.ini</language>
+	</languages>
+	<config>
+	</config>
+</extension>

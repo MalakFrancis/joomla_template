@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form>
+	<field type="text" name="title" />
+	<field type="textarea" name="text" />
+	<field type="text" name="link" />
+</form>

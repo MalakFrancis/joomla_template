@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form>
+	<field type="text" name="title" />
+	<field type="textarea" name="text" />
+	<field type="media" name="screenshot" directory="apps" />
+	<field type="media" name="background" directory="apps"/> 
+</form>
